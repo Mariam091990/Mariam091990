@@ -166,11 +166,12 @@ I value:
 
 ---
 
-## 📫 Connect With Me
+## 🌐 Connect with Me
 
-📧 **Email:** [taskiamariam09@gmail.com](mailto:taskiamariam09@gmail.com)
-
-💻 **GitHub:** [github.com/Mariam091990](https://github.com/Mariam091990)
+- 💼 Portfolio: [Visit My Portfolio](https://my-portfolio-eight-kappa-21.vercel.app/)
+- 🔗 LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/mariam-farzana-09/)
+- 💻 GitHub: [Mariam091990](https://github.com/Mariam091990)
+- 📧 Email: [taskiamariam09@gmail.com](mailto:taskiamariam09@gmail.com)
 
 ---
 
