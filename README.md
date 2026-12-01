@@ -95,6 +95,15 @@ Neon • MongoDB Atlas • Prisma Studio • Firebase • pnpm • npm
 
 ## 📂 Featured Projects
 
+### 🛠️ Equipment Rental Platform
+
+A full-stack equipment rental platform connecting equipment owners with renters, featuring equipment management, rental bookings, role-based dashboards, and secure online payments.
+
+🌐 Live Demo (https://equipment-rental-platform-client.vercel.app) 💻 [Client Repository](https://github.com/Mariam091990/equipment-rental-platform.git) ⚙️ [Server Repository](https://github.com/Mariam091990/equipment-rental-platform-server.git)
+
+**Focus:** Next.js • TypeScript • Tailwind CSS • MongoDB • Express.js • Better Auth • Stripe • REST API • Role-Based Access Control
+
+
 ### 🚗 Vehicle Rental System
 
 A backend-focused vehicle rental system built around users, vehicles, bookings, authentication, and role-based access.
